@@ -1,3 +1,3 @@
-Welcome to the iTer wiki!
+
 <br>
-hallois
+hallois her er vår fantastiske applikasjon laget av noen spenstige folk.
